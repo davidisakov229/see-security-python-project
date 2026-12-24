@@ -1,0 +1,5 @@
+A previously undocumented threat actor has been linked to  cyber attack targeting an aerospace organization in the U.S. as part of what's suspected to be a cyber espionage mission.
+
+The BlackBerry Threat Research and Intelligence team is tracking the activity cluster as AeroBlade. Its origin is currently unknown and it's not clear if the attack was successful.
+
+"The actor used spear-phishing as A delivery mechanism: A weaponized document, sent as an email attachment, contains an embedded remote template injection technique and "a" malicious VBA macro code, td
